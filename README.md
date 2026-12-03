@@ -40,6 +40,7 @@ scripts/
 
 | Pasta | Tipo | Data |
 |-------|------|------|
+| [newsletter-colecao-antonella-2026-12-03](emails/newsletter-colecao-antonella-2026-12-03/) | Newsletter (Coleção Antonella) | 2026-12-03 |
 | [newsletter-semanal-bloom-sale-envio2-2026-11-16](emails/newsletter-semanal-bloom-sale-envio2-2026-11-16/) | Newsletter semanal (Bloom Sale, 2º envio, reforço Black Friday) | 2026-11-16 |
 | [newsletter-semanal-piercings-2026-11-16](emails/newsletter-semanal-piercings-2026-11-16/) | Newsletter semanal (Piercings) | 2026-11-16 |
 | [newsletter-semanal-bloom-sale-2026-10-29](emails/newsletter-semanal-bloom-sale-2026-10-29/) | Newsletter semanal (Bloom Sale) | 2026-10-29 |
