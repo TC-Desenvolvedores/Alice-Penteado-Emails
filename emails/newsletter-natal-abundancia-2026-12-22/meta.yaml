@@ -1,0 +1,37 @@
+slug: newsletter-natal-abundancia-2026-12-22
+tipo: newsletter
+cliente: Alice Penteado
+plataforma: RD Station Marketing
+criado_em: 2026-12-22
+status: imagens publicadas; falta importar email-rd.html no RD e enviar teste
+origem:
+  drive: https://drive.google.com/drive/folders/1wdfYbT74LP918dmP9Ai4zyp8abVJzVrv
+  zip: newsletter-natal-abundancia-v2-rdstation.zip
+  instrucoes: LEIA-ME_instrucoes-de-montagem.txt
+  notas: HTML do zip sem alteração de conteúdo (removida só a meta interna claude:search).
+
+campanha:
+  nome_sugerido: "Newsletter Natal Abundância"
+  assunto: "Neste Natal, presenteie com um desejo"
+  preheader: "Amuletos de amor, boa sorte, proteção e prosperidade para o ano que começa."
+  remetente: "Alice Penteado"
+  data_disparo: a definir
+
+publicacao:
+  importar_via_url_raw: https://raw.githubusercontent.com/TC-Desenvolvedores/Alice-Penteado-Emails/feat/newsletter-natal-abundancia-2026-12-22/emails/newsletter-natal-abundancia-2026-12-22/email-rd.html
+
+publicacao_rd:
+  metodo: Importar com HTML (novo editor)
+  html_importar: email-rd.html
+  imagens_mapeamento: imagens-urls.yaml
+  imagens_publicadas: true
+  html_sem_preview_descadastro: true
+  rascunho_rd:
+    nome: "[TC] Newsletter Natal Abundância - 2026-12-22"
+    email_id: 23887275
+    conta_rd: Alice Penteado (975793)
+  importacao_html: manual pelo usuario
+
+pendencias:
+  - Importar o HTML no RD e enviar teste (computador e celular)
+  - 'Excluir a LP temporária "[TC] temp upload — newsletter-natal-abundancia-2026-12-22" (ID 9548224)'
