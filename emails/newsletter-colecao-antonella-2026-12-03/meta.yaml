@@ -1,0 +1,47 @@
+slug: newsletter-colecao-antonella-2026-12-03
+tipo: newsletter
+cliente: Alice Penteado
+plataforma: RD Station Marketing
+criado_em: 2026-12-03
+status: rascunho RD criado e imagens publicadas; falta importar email-rd.html no RD e enviar teste
+origem:
+  drive: https://drive.google.com/drive/folders/177u-hw-ovl0XUWxK7k0sOXKglawVZOL5
+  zip: Newsletter_Colecao_Antonella_RDStation.zip (pasta "Coleção Antonella", compartilhada por aa.caastro)
+  instrucoes: LEIA-ME_instrucoes-de-montagem.txt
+  notas: >-
+    HTML em modo responsivo único (computador 600 px, celular via @media até 620 px).
+    Marcadores {{IMAGEM_XX}} trocados por imagens/NN-*.ext neste email.html.
+    Sem links de preview/descadastro (o RD inclui por padrão).
+
+campanha:
+  nome_sugerido: "Newsletter Coleção Antonella"
+  assunto_sugerido: "Coleção Antonella: um jardim inteiro para os pequenos"
+  assunto_status: a confirmar com a Amanda antes de programar
+  preheader: "Brincos e pulseiras em ouro 18k para bebês e crianças."
+  data_disparo: a definir
+
+publicacao_rd:
+  metodo: Importar com HTML (novo editor)
+  html_trabalho: email.html
+  html_importar: email-rd.html
+  gerar_email_rd: python scripts/build_email_rd.py newsletter-colecao-antonella-2026-12-03
+  imagens_mapeamento: imagens-urls.yaml
+  html_sem_preview_descadastro: true
+  imagens_publicadas: true
+  rascunho_rd:
+    nome: "[TC] Newsletter Coleção Antonella - 2026-12-03"
+    email_id: 23779929
+    conta_rd: Alice Penteado (975793)
+  importacao_html: manual pelo usuario
+  teste: enviar e-mail de teste (Gmail web/app, Apple Mail/iPhone, Outlook) e checar mosaico e botao no celular
+
+pendencias:
+  - Confirmar assunto com a Amanda
+  - Importar email-rd.html no RD (manual) e enviar teste
+
+links:
+  site: https://alicepenteado.com.br/
+  colecao: https://alicepenteado.com.br/colecao-antonella-1yhaw/
+  instagram: https://www.instagram.com/Alice_penteado
+  whatsapp_concierge: "https://wa.me/5511985555134?text=Olá, gostaria de conhecer a Coleção Antonella."
+  whatsapp_atelie: "https://wa.me/5511985555134?text=Olá, gostaria de conhecer o ateliê Alice Penteado"
