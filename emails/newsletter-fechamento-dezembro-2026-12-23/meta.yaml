@@ -1,0 +1,35 @@
+slug: newsletter-fechamento-dezembro-2026-12-23
+tipo: newsletter
+cliente: Alice Penteado
+plataforma: RD Station Marketing
+criado_em: 2026-12-23
+status: imagens publicadas; falta importar email-rd.html no RD e enviar teste
+origem:
+  zip: news-fechamento-dezembro-2026.zip
+  notas: HTML da segunda versão do zip (ajuste de responsividade e cor de "Boas Festas!"), só images/ -> imagens/. Imagens iguais às da primeira versão.
+
+campanha:
+  nome_sugerido: "Newsletter Feliz Natal"
+  assunto: "Feliz Natal! Boas Festas da Alice Penteado"  # sugestão: o zip não traz assunto
+  preheader: "Que cada momento seja iluminado por gratidão e alegria."
+  remetente: "Alice Penteado"
+  data_disparo: a definir
+
+publicacao:
+  importar_via_url_raw: https://raw.githubusercontent.com/TC-Desenvolvedores/Alice-Penteado-Emails/main/emails/newsletter-fechamento-dezembro-2026-12-23/email-rd.html
+
+publicacao_rd:
+  metodo: Importar com HTML (novo editor)
+  html_importar: email-rd.html
+  imagens_mapeamento: imagens-urls.yaml
+  imagens_publicadas: true
+  html_sem_preview_descadastro: true
+  rascunho_rd:
+    nome: "[TC] Newsletter Feliz Natal - 2026-12-23"
+    email_id: 23893480
+    conta_rd: Alice Penteado (975793)
+  importacao_html: manual pelo usuario
+
+pendencias:
+  - Confirmar o assunto sugerido
+  - Importar o HTML no RD e enviar teste (computador e celular)
