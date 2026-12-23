@@ -16,7 +16,7 @@ campanha:
   data_disparo: a definir
 
 publicacao:
-  importar_via_url_raw: https://raw.githubusercontent.com/TC-Desenvolvedores/Alice-Penteado-Emails/feat/newsletter-fechamento-dezembro-2026-12-23/emails/newsletter-fechamento-dezembro-2026-12-23/email-rd.html
+  importar_via_url_raw: https://raw.githubusercontent.com/TC-Desenvolvedores/Alice-Penteado-Emails/main/emails/newsletter-fechamento-dezembro-2026-12-23/email-rd.html
 
 publicacao_rd:
   metodo: Importar com HTML (novo editor)
