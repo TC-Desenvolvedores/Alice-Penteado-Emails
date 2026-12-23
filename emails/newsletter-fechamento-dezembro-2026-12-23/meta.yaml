@@ -6,7 +6,7 @@ criado_em: 2026-12-23
 status: imagens publicadas; falta importar email-rd.html no RD e enviar teste
 origem:
   zip: news-fechamento-dezembro-2026.zip
-  notas: HTML do zip sem alteração de conteúdo (só images/ -> imagens/).
+  notas: HTML da segunda versão do zip (ajuste de responsividade e cor de "Boas Festas!"), só images/ -> imagens/. Imagens iguais às da primeira versão.
 
 campanha:
   nome_sugerido: "Newsletter Feliz Natal"
